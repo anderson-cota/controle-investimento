@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view"
+    
+    >
+
+    <item android:id="@+id/nav_home"
+        android:title="@string/home"
+        android:icon="@drawable/baseline_home_24" />
+
+    <item android:id="@+id/nav_my_investiment"
+        android:title="Meus investimentos"
+        android:icon="@drawable/baseline_drive_folder_upload_24" />
+
+    <item android:id="@+id/nav_add_investments"
+        android:title="Adicionar investimentos"
+        android:icon="@drawable/baseline_add_24" />
+
+    <item android:id="@+id/nav_graphics"
+        android:title="Gráficos"
+        android:icon="@drawable/baseline_align_vertical_bottom_24" />
+
+
+</menu>

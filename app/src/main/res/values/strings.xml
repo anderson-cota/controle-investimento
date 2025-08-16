@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Controle Investimentos</string>
+    <string name="home">Início</string>
+    <string name="navigation_drawer_open">Abrir menu</string>
+    <string name="navigation_drawer_close">Fechar menu</string>
+    <string name="my_investiments">Meus Investimentos</string>
+    <string name="add_investimenst">Adicionar Investimentos</string>
+    <string name="graphics">Gráficos</string>
+</resources>
