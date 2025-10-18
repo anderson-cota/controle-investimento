@@ -32,7 +32,7 @@ class MainActivity : AppCompatActivity() {
 
         appBarConfiguration = AppBarConfiguration(
             setOf(
-                R.id.nav_home, R.id.nav_my_investiment, R.id.nav_add_investments, R.id.nav_graphics
+                R.id.nav_home, R.id.nav_my_investiment, R.id.nav_transaction, R.id.nav_list_transactions
             ), binding.main
         )
         setupActionBarWithNavController(navController, appBarConfiguration)

@@ -16,14 +16,15 @@
         android:label="@string/my_investiments"
         tools:layout="@layout/fragment_my_investments" />
     <fragment
-        android:id="@+id/nav_add_investments"
-        android:name="com.example.controleinvestimentos.view.AddInvestimenstFragment"
-        android:label="@string/add_investimenst"
-        tools:layout="@layout/fragment_add_investments" />
+        android:id="@+id/nav_transaction"
+        android:name="com.example.controleinvestimentos.view.TransactionFragment"
+        android:label="@string/transaction"
+        tools:layout="@layout/fragment_transaction" />
+
     <fragment
-        android:id="@+id/nav_graphics"
-        android:name="com.example.controleinvestimentos.view.GraphicsFragment"
-        android:label="@string/graphics"
-        tools:layout="@layout/fragment_graphics" />
+        android:id="@+id/nav_list_transactions"
+        android:name="com.example.controleinvestimentos.view.ListTransactionsFragment"
+        android:label="@string/list_transactions"
+        tools:layout="@layout/fragment_list_transactions" />
 
 </navigation>

@@ -3,7 +3,11 @@
     <string name="home">Início</string>
     <string name="navigation_drawer_open">Abrir menu</string>
     <string name="navigation_drawer_close">Fechar menu</string>
-    <string name="my_investiments">Meus Investimentos</string>
-    <string name="add_investimenst">Adicionar Investimentos</string>
-    <string name="graphics">Gráficos</string>
+    <string name="my_investiments">Meus investimentos</string>
+    <string name="sale_of_actives">Vender ativos</string>
+    <string name="transaction">Cadastrar transação</string>
+    <string name="list_transactions">Listar transações</string>
+    <string name="home_title_total_balance">Saldo total:</string>
+    <string name="home_title_evolution">Evolução %:</string>
+    <string name="home_title_evolution_last_investments">Últimos investimentos</string>
 </resources>

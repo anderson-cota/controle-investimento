@@ -1,45 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent">
 
-    <TextView
-        android:id="@+id/txt_title"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="40dp"
-        android:text="Resumo dos investimentos"
-        android:textColor="@color/blue_700"
-        android:textSize="25sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="ExtraText">
+
 
     <TextView
         android:id="@+id/txt_title_saldo"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="20dp"
+         android:gravity="center"
         android:layout_marginTop="40dp"
-        android:text="Saldo total:"
-
-        android:textColor="@color/blue_200"
-        android:textSize="25sp"
+        android:text="@string/home_title_total_balance"
+        android:textColor="@color/white"
+        android:textSize="40sp"
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/txt_title" />
+        app:layout_constraintTop_toTopOf="parent"/>
 
     <TextView
         android:id="@+id/txt_total_value"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="20dp"
+        android:gravity="center"
         android:layout_marginTop="5dp"
         android:text="R$ 15.250,00"
-        android:textColor="@color/blue_700"
+        android:textColor="@color/blue_200"
         android:textSize="25sp"
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
@@ -47,57 +36,54 @@
 
     <TextView
         android:id="@+id/txt_title_saldo_rendimento"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="20dp"
+        android:gravity="center"
         android:layout_marginTop="10dp"
-        android:text="Rendimentos:"
-        android:textColor="@color/blue_200"
-        android:textSize="25sp"
+        android:text="@string/home_title_evolution"
+        android:textColor="@color/white"
+        android:textSize="40sp"
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/txt_total_value" />
 
     <TextView
         android:id="@+id/txt_rendimento_value"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginStart="20dp"
+        android:gravity="center"
         android:layout_marginTop="5dp"
-        android:text="R$ 250,00"
-        android:textColor="@color/blue_700"
+        android:text="+ 12 %"
+        android:textColor="@color/blue_200"
         android:textSize="25sp"
         android:textStyle="bold"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/txt_title_saldo_rendimento" />
 
-    <TextView
-        android:id="@+id/txt_title_last_investments"
+    <View
+        android:id="@+id/view"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="30dp"
-        android:gravity="center"
-        android:text="Últimos investimentos"
-        android:textColor="@color/blue_700"
-        android:textSize="25sp"
-        android:textStyle="bold"
-        app:layout_constraintTop_toBottomOf="@id/txt_rendimento_value" />
+        android:layout_height="2dp"
+        android:background="@color/blue_200"
+        android:layout_marginTop="35dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginEnd="35dp"
+        app:layout_constraintTop_toBottomOf="@id/txt_rendimento_value"
+         />
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rv_main"
+    <com.github.mikephil.charting.charts.PieChart
+        android:id="@+id/pieChart"
         android:layout_width="match_parent"
-
         android:layout_height="300dp"
-        android:layout_marginTop="5dp"
-        tools:itemCount="4"
-        tools:orientation="vertical"
-        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-        tools:listitem="@layout/item_investment_home"
-        app:layout_constraintTop_toBottomOf="@id/txt_title_last_investments"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
 
-
-        />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view"
+        tools:ignore="MissingClass" />  <!-- ajuste para o id do último TextView -->
 
     />
+
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
